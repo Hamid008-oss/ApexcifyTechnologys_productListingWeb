@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Listing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section class="container">
+    <h1>🛒 Product List</h1>
+
+    
+    <button id="themeToggle" class="theme-btn">🌙 Dark Mode</button>
+    
+    <div class="product-card">
+      <img id="image" src="" alt="Product Image">
+      <h2 id="title"></h2>
+      <p><strong>Owner:</strong> <span id="owner"></span></p>
+      <p><strong>Price:</strong> $<span id="price"></span></p>
+    </div>
+
+    
+    <div class="controls">
+      <button id="prevBtn">⬅ Previous</button>
+      <button id="nextBtn">Next ➡</button>
+    </div>
+
+    
+    <div class="filter">
+      <label>Filter by Owner:</label>
+      <select id="filterSelect">
+        <option value="all">All</option>
+      </select>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
